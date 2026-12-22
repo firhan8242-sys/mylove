@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Galaxy of Love</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="galaxy"></canvas>
+
+    <section id="intro" class="screen">
+        <div class="intro-card">
+            <div class="tiny-heart">♡</div>
+            <h1>A Galaxy of<br>Love for You</h1>
+            <p>A little universe made just for you.</p>
+            <button id="startBtn">Open Your Universe ♡</button>
+        </div>
+    </section>
+
+    <main id="universe" class="hidden">
+        <div class="heading">
+            <p>MY UNIVERSE</p>
+            <h1>You're My Everything</h1>
+        </div>
+
+        <div class="galaxy-scene">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+
+            <div class="center-glow"></div>
+
+            <div class="heart-container">
+                <div class="heart">♥</div>
+            </div>
+
+            <div class="orbit-text" id="orbitText">
+                <span>YOU ARE MY SUNSHINE ♡</span>
+                <span>MY FAVORITE PERSON ♡</span>
+                <span>MY LITTLE UNIVERSE ♡</span>
+                <span>FOREVER IN MY HEART ♡</span>
+            </div>
+        </div>
+
+        <div class="bottom-text">
+            <h2>My universe begins with you.</h2>
+            <p>Every star reminds me of how special you are.</p>
+        </div>
+
+        <div class="buttons">
+            <button id="firstCard">♡ My Message</button>
+            <button id="secondCard">♡ Two Messages</button>
+        </div>
+    </main>
+
+    <div class="modal hidden" id="messageOne">
+        <div class="message-card">
+            <button class="close">×</button>
+            <div class="card-icon">🌷</div>
+            <h2>A Little Reminder</h2>
+            <p>
+                Out of all the stars in the universe,
+                you're the one I would always choose.
+                You make my ordinary days feel special,
+                and I'm so lucky to have you in my life.
+            </p>
+            <span>♡ Always special to me ♡</span>
+        </div>
+    </div>
+
+    <div class="modal hidden" id="messageTwo">
+        <div class="message-card">
+            <button class="close">×</button>
+            <div class="card-icon">💗</div>
+            <h2>Two Little Promises</h2>
+            <p>
+                I promise to keep choosing you,
+                to support you, and to appreciate
+                all the little things that make you YOU.
+                No matter how many stars shine above us,
+                you'll always be one of my favorites.
+            </p>
+            <span>Made with love ♡</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
